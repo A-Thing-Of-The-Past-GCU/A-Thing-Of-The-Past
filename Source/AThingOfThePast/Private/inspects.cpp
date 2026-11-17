@@ -1,6 +1,6 @@
 // Copyright GCU 2026. All rights reserved.
 //Gets inspects header and the player controller components so they can be used to stop the player.
-#include "inspects.h"
+/* #include "inspects.h"
 #include "GameFramework/PlayerController.h"
 #include "GameFramework/Character.h"
 #include "GameFramework/CharacterMovementComponent.h"
@@ -156,4 +156,4 @@ void AInspects::RotateItem(float MouseX, float MouseY)
 
 	// Update the object's rotation.
 	SetActorRotation(CurrentRotation);
-} 
+} */

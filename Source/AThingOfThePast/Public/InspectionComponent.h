@@ -66,25 +66,35 @@ public:
     // Does the item have durability?
     UPROPERTY(EditAnywhere, BlueprintReadWrite,
         Category = "Durability")
-    bool bHasDurability = false;
+    bool HasDurability = false;
 
     // Current durability
     UPROPERTY(EditAnywhere, BlueprintReadWrite,
         Category = "Durability",
-        meta = (EditCondition = "bHasDurability", ClampMin = "0"))
+        meta = (EditCondition = "HasDurability", ClampMin = "0"))
     float Durability = 100.0f;
 
     // Maximum durability
     UPROPERTY(EditAnywhere, BlueprintReadWrite,
         Category = "Durability",
-        meta = (EditCondition = "bHasDurability", ClampMin = "1"))
+        meta = (EditCondition = "HasDurability", ClampMin = "1"))
     float MaxDurability = 100.0f;
 
     // Text written on paper
     UPROPERTY(EditAnywhere, BlueprintReadWrite,
-        Category = "Paper",
-        meta = (MultiLine = true))
+        Category = "Paper", meta = (MultiLine = true))
     FText PaperContents;
+
+    UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Paper", meta = (MultiLine = true))
+    FText FrontPageContents;
+
+
+    UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Paper",  meta = (MultiLine = true))
+
+    FText BackPageContents;
+
+    UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Paper")
+    bool showingBack = false;
 
 
 private:

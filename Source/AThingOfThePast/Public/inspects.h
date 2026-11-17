@@ -1,6 +1,6 @@
 #pragma once
 
-#include "CoreMinimal.h"
+/*#include "CoreMinimal.h"
 #include "Interaction/Interactable.h"
 #include "inspects.generated.h"
 
@@ -102,4 +102,4 @@ private:
 
 	// Stores the controller so the camera and player movement can be accessed
 	APlayerController* InspectController = nullptr;
-};
+};*/
