@@ -1,6 +1,6 @@
 #pragma once
 
-/*#include "CoreMinimal.h"
+#include "CoreMinimal.h"
 #include "Interaction/Interactable.h"
 #include "inspects.generated.h"
 
@@ -13,7 +13,7 @@ enum class InspectItemType : uint8
 	Key
 };
 
-
+/*
 UCLASS()
 class ATHINGOFTHEPAST_API AInspects : public AInteractable
 {
