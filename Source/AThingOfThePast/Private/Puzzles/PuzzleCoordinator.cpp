@@ -57,6 +57,10 @@ void APuzzleCoordinator::SetSolved(const bool NewSolved)
 void APuzzleCoordinator::BeginPlay()
 {
 	Super::BeginPlay();
+	
+	//Jank
+	bSolved = !bSolved;
+	SetSolved(!bSolved);
 
 	for (auto PuzzleActor : PuzzleActors)
 	{
@@ -83,15 +87,19 @@ void APuzzleCoordinator::BeginPlay()
 }
 
 void APuzzleCoordinator::OnComponentSolvedChanged_Implementation(const bool NewSolved)
-{
+{	
+	bool isSolved = true;
 	for (const auto SolverComponent : SolverComponents)
 	{
-		if (SolverComponent->bSolved == bSolved)
+		if (!SolverComponent->bSolved)
 		{
-			return;
+			isSolved = false;
+			break;
 		}
 	}
 	
-	SetSolved(NewSolved);
+	if (isSolved == bSolved) return;
+	
+	SetSolved(isSolved);
 }
 
